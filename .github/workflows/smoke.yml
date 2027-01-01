@@ -10,7 +10,7 @@ jobs:
       - name: Checkout
         uses: p6m7g8-actions/gh-repo-checkout@main
 
-      - name: Run gh-token-normalize action
+      - name: Run gh-token-resolve action
         id: token
         uses: ./
         with:
