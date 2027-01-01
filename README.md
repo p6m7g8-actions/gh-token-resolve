@@ -1,6 +1,6 @@
-# p6m7g8-actions/gh-token-normalize
+# p6m7g8-actions/gh-token-resolve
 
-- [p6m7g8-actions/gh-token-normalize](#p6m7g8-actionsgh-token-normalize)
+- [p6m7g8-actions/gh-token-resolve](#p6m7g8-actionsgh-token-resolve)
   - [Usage](#usage)
 
 ## Usage
